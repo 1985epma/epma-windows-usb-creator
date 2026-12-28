@@ -23,7 +23,7 @@ default = ["gui"]
 gui = ["dep:eframe", "dep:rfd"]
 
 [dependencies]
-sha2 = "0.10"
+sha2 = "0.11"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 regex = "1"
@@ -35,7 +35,7 @@ clap = { version = "4", features = ["derive", "wrap_help"] }
 tempfile = "3"
 plist = "1"
 webbrowser = "1"
-eframe = { version = "0.37", optional = true }
+eframe = { version = "0.38", optional = true }
 rfd = { version = "0.18", optional = true }
 # --- extra dependencies added by the porting agents (one line each, say which agent in a comment) ---
 
@@ -43,7 +43,7 @@ rfd = { version = "0.18", optional = true }
 libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Storage_FileSystem",
